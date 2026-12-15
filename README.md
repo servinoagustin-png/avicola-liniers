@@ -37,6 +37,16 @@ assets/
 5. **Logos de marcas.** Poné los logos oficiales en `assets/img/marcas/` y completá `logo` en
    `MARCAS` dentro de `products.js`. Mientras ese campo esté vacío, se muestra el nombre de la marca.
 
+## Foto distinta por marca
+
+En `products.js`, cada producto con `opciones` puede tener `fotosOpciones`: al tocar una marca en la tarjeta,
+la foto cambia. La clave debe ser igual al texto de la opción. Las fotos van en `assets/img/productos/` (800×600, `.webp`).
+
+## Sección de repartidores
+
+Está en `index.html` (`id="repartidores"`). No muestra precios: aclara que son precios directos de peladero y
+manda a consultar por WhatsApp con un mensaje propio (`data-wa-msg`).
+
 ## Cambiar el WhatsApp
 
 En `config.js`, `whatsapp: "5491156359154"`. El formato es 54 + 9 + código de área + número, sin espacios ni signos.
@@ -55,5 +65,5 @@ Para probarla en tu computadora:
 
 Después de publicar:
 - Cargá el sitio en **Google Search Console**.
-- Creá o reclamá el perfil de **Google Business** con la misma dirección y teléfono. Es lo que más pesa en búsquedas como "pollería en Liniers".
+- Creá o reclamá el perfil de **Google Business** con la misma dirección y teléfono. Es lo que más pesa en búsquedas como "distribuidora en Liniers".
 - Poné el link del sitio en el perfil de WhatsApp Business y en tus redes.

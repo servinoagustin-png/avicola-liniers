@@ -31,7 +31,8 @@
 
   /* ---------- Datos del negocio en la página ---------- */
   function applyConfig() {
-    $$("[data-wa]").forEach(function (a) { a.href = waLink(generalMessage()); });
+    // Cada botón puede tener su propio mensaje con data-wa-msg; si no, usa el general
+    $$("[data-wa]").forEach(function (a) { a.href = waLink(a.getAttribute("data-wa-msg") || generalMessage()); });
 
     var d = CFG.direccion || {};
     var corta = [d.calle, d.barrio].filter(Boolean).join(", ");
@@ -116,8 +117,14 @@
     return "";
   }
 
+  // Foto de una opción (marca/variante). Si no tiene, usa la foto general del producto.
+  function optionPhoto(p, opt) {
+    return (p.fotosOpciones && p.fotosOpciones[opt]) || p.foto;
+  }
+
   function cardHTML(p, i) {
     var opts = p.opciones || [];
+    var foto = opts.length ? optionPhoto(p, opts[0]) : p.foto;
     var group = "";
     if (opts.length) {
       group = '<fieldset class="opts"><legend>' + esc(p.opcionesTitulo || "Opción") + "</legend><div class=\"opts__row\">" +
@@ -130,8 +137,8 @@
     return '<article class="card reveal" data-cat="' + esc(p.categoria) + '" style="--d:' + (i % 4) * 70 + 'ms">' +
       '<div class="card__media">' +
         (p.etiqueta ? '<span class="card__tag">' + esc(p.etiqueta) + "</span>" : "") +
-        (p.foto
-          ? '<img src="' + esc(photoURL(p.foto, 800, 600)) + '" srcset="' + esc(photoURL(p.foto, 480, 360)) + ' 480w, ' + esc(photoURL(p.foto, 800, 600)) + ' 800w"' +
+        (foto
+          ? '<img src="' + esc(photoURL(foto, 800, 600)) + '" srcset="' + esc(photoURL(foto, 480, 360)) + ' 480w, ' + esc(photoURL(foto, 800, 600)) + ' 800w"' +
             ' sizes="(min-width: 1000px) 33vw, (min-width: 600px) 50vw, 100vw" data-fallback="' + esc(p.imagen || "") + '"'
           : '<img src="' + esc(p.imagen) + '" class="is-illustration"') +
         ' alt="' + esc(p.nombre) + '" loading="lazy" decoding="async" width="800" height="600">' +
@@ -163,6 +170,44 @@
         if (fb) { img.src = fb; img.classList.add("is-illustration"); }
       }
       img.addEventListener("error", fail, { once: true });
+    });
+
+    // Al tocar una marca/variante, la tarjeta muestra la foto de esa opción
+    grid.addEventListener("change", function (e) {
+      var input = e.target;
+      if (!input || input.type !== "radio") return;
+      var card = input.closest(".card");
+      var btn = card && card.querySelector("[data-product]");
+      if (!btn) return;
+      var id = btn.getAttribute("data-product");
+      var p = null;
+      for (var k = 0; k < PRODS.length; k++) if (PRODS[k].id === id) { p = PRODS[k]; break; }
+      if (!p || !p.fotosOpciones) return;
+      var src = optionPhoto(p, input.value);
+      var img = card.querySelector(".card__media img");
+      if (!img || !src || img.getAttribute("data-current") === src) return;
+      img.setAttribute("data-current", src);
+      img.style.opacity = "0";
+      setTimeout(function () {
+        var next = new Image();
+        next.onload = function () {
+          img.removeAttribute("srcset");
+          img.classList.remove("is-illustration");
+          img.src = src;
+          img.alt = p.nombre + " " + input.value;
+          img.style.opacity = "1";
+        };
+        next.onerror = function () { img.style.opacity = "1"; };
+        next.src = src;
+      }, 160);
+    });
+
+    // Precarga las fotos de las demás opciones para que el cambio sea instantáneo
+    window.addEventListener("load", function () {
+      PRODS.forEach(function (p) {
+        if (!p.fotosOpciones) return;
+        Object.keys(p.fotosOpciones).forEach(function (k) { new Image().src = p.fotosOpciones[k]; });
+      });
     });
 
     var used = CATS.filter(function (c) { return PRODS.some(function (p) { return p.categoria === c.id; }); });

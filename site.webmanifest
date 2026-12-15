@@ -1,7 +1,7 @@
 {
   "name": "Avícola Liniers",
   "short_name": "Avícola Liniers",
-  "description": "Pollería en Liniers. Pedidos por WhatsApp.",
+  "description": "Distribuidora en Liniers. Pedidos por WhatsApp.",
   "start_url": "/",
   "display": "standalone",
   "background_color": "#0d0a09",

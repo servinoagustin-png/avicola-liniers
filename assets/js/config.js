@@ -44,14 +44,6 @@ window.SITE_CONFIG = {
     { dias: "Horario", horas: "6:00 a 13:00 hs" }
   ],
 
-  /* Fotos de ambiente (Unsplash, licencia libre).
-     Reemplazalas por fotos del local cuando las tengas. */
-  fotos: {
-    portada1: "https://images.unsplash.com/photo-1788096787729-b19085a8f131",
-    portada2: "https://images.unsplash.com/photo-1516448620398-c5f44bf9f441",
-    nosotros: "https://images.unsplash.com/photo-1788096787023-6468b123642c"
-  },
-
   /* Redes sociales: COMPLETAR con las URL completas.
      Las que queden vacías no se muestran. */
   redes: {

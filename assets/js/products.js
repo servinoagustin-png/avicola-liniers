@@ -9,6 +9,9 @@
    • "imagen": ilustración de respaldo si la foto no carga.
    • "opciones": marcas o variantes disponibles (solo informativas).
      El mensaje de WhatsApp es el mismo para todos los productos.
+   • "fotosOpciones" (opcional): una foto distinta para cada opción. Al tocar
+     la marca, la tarjeta cambia a su foto. La clave debe ser igual al texto
+     de la opción. Si una opción no está, se usa "foto".
    • "etiqueta" (opcional): texto corto destacado sobre la foto.
    • No hay precios: los pedidos se coordinan por WhatsApp.
    ========================================================= */
@@ -30,7 +33,9 @@ window.MARCAS = [
   { nombre: "Óptimo",       logo: "" },
   { nombre: "Sol de Campo", logo: "" },
   { nombre: "McCain",       logo: "" },
-  { nombre: "Tres Arroyos", logo: "" }
+  { nombre: "Tres Arroyos", logo: "" },
+  { nombre: "San Diego",    logo: "" },
+  { nombre: "Don Edgardo",  logo: "" }
 ];
 
 window.PRODUCTOS = [
@@ -43,7 +48,12 @@ window.PRODUCTOS = [
     imagen: "assets/img/productos/supremas.svg",
     etiqueta: "Más pedido",
     opcionesTitulo: "Marca",
-    opciones: ["Premium", "Soychu", "Óptimo"]
+    opciones: ["Premium", "Soychu", "Óptimo"],
+    fotosOpciones: {
+      "Premium": "assets/img/productos/supremas.webp",
+      "Soychu":  "assets/img/productos/supremas-soychu.webp",
+      "Óptimo":  "assets/img/productos/supremas-optimo.webp"
+    }
   },
   {
     id: "pata-muslo",
@@ -53,7 +63,11 @@ window.PRODUCTOS = [
     foto: "assets/img/productos/pata-muslo.webp",
     imagen: "assets/img/productos/pata-muslo.svg",
     opcionesTitulo: "Marca",
-    opciones: ["Premium", "Soychu"]
+    opciones: ["Premium", "Soychu"],
+    fotosOpciones: {
+      "Premium": "assets/img/productos/pata-muslo.webp",
+      "Soychu":  "assets/img/productos/pata-muslo-soychu.webp"
+    }
   },
   {
     id: "pollo-cajon",
@@ -62,7 +76,12 @@ window.PRODUCTOS = [
     descripcion: "Pollos enteros frescos, por cajón.",
     foto: "assets/img/productos/pollo-cajon.webp",
     imagen: "assets/img/productos/pollo-cajon.svg",
-    opciones: []
+    opcionesTitulo: "Marca",
+    opciones: ["San Diego", "Don Edgardo"],
+    fotosOpciones: {
+      "San Diego":   "assets/img/productos/pollo-cajon.webp",
+      "Don Edgardo": "assets/img/productos/pollo-cajon.webp"
+    }
   },
   {
     id: "garritas",
@@ -102,7 +121,11 @@ window.PRODUCTOS = [
     imagen: "assets/img/productos/panificado.svg",
     marca: "Sol de Campo",
     opcionesTitulo: "Producto",
-    opciones: ["Pan rallado", "Rebozador"]
+    opciones: ["Pan rallado", "Rebozador"],
+    fotosOpciones: {
+      "Pan rallado": "assets/img/productos/pan-rallado.webp",
+      "Rebozador":   "assets/img/productos/rebozador.webp"
+    }
   },
   {
     id: "congelados",
@@ -112,6 +135,10 @@ window.PRODUCTOS = [
     foto: "assets/img/productos/congelados.webp",
     imagen: "assets/img/productos/congelados.svg",
     opcionesTitulo: "Marca",
-    opciones: ["McCain", "Tres Arroyos"]
+    opciones: ["McCain", "Tres Arroyos"],
+    fotosOpciones: {
+      "McCain":       "assets/img/productos/congelados.webp",
+      "Tres Arroyos": "assets/img/productos/congelados-tres-arroyos.webp"
+    }
   }
 ];
