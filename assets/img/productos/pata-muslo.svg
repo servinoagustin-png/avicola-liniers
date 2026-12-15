@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" role="img" aria-label="Pata y muslo de pollo"><ellipse cx="200" cy="262" rx="150" ry="16" fill="#000" opacity=".35"/>
+<ellipse cx="200" cy="205" rx="165" ry="58" fill="#2a2220"/><ellipse cx="200" cy="199" rx="145" ry="46" fill="#3a2e2a"/>
+<path d="M232 118C244 78 318 72 336 112C350 146 322 184 282 182C248 180 224 152 232 118Z" fill="#EDB088"/>
+<path d="M248 120C256 94 306 90 318 116C326 136 306 160 280 158C256 156 242 140 248 120Z" fill="#F5C9A6"/>
+<path d="M196 168L268 214" stroke="#F4ECDF" stroke-width="20" stroke-linecap="round"/>
+<circle cx="270" cy="206" r="13" fill="#F4ECDF"/><circle cx="262" cy="224" r="13" fill="#F4ECDF"/>
+<path d="M196 168L262 210" stroke="#fff" stroke-width="6" stroke-linecap="round" opacity=".6"/>
+<path d="M106 196C66 166 98 98 168 104C216 108 238 146 222 174C206 200 150 222 106 196Z" fill="#EFB58D"/>
+<path d="M120 184C94 160 118 118 166 122C198 126 212 150 200 168C186 188 148 200 120 184Z" fill="#F7D0AE"/>
+<ellipse cx="150" cy="140" rx="18" ry="8" fill="#fff" opacity=".35" transform="rotate(-20 150 140)"/></svg>

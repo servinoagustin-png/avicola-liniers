@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" role="img" aria-label="Pan rallado y rebozador"><ellipse cx="200" cy="262" rx="150" ry="16" fill="#000" opacity=".35"/>
+<path d="M218 64H322L332 244H208Z" fill="#B8131C"/><path d="M218 64l9 10 9-10 9 10 9-10 9 10 9-10 9 10 9-10 9 10 9-10 8 10H218Z" fill="#8E0E15"/>
+<rect x="216" y="120" width="112" height="34" fill="#F6B91A"/>
+<text x="272" y="143" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-weight="900" font-size="15" fill="#2a1606">REBOZADOR</text>
+<path d="M88 78H200L212 250H76Z" fill="#D61A26"/><path d="M88 78l9 10 9-10 9 10 9-10 9 10 9-10 9 10 9-10 9 10 9-10 9 10 5-10H88Z" fill="#A5121B"/>
+<rect x="82" y="132" width="124" height="38" fill="#F6B91A"/>
+<text x="144" y="158" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-weight="900" font-size="15" fill="#2a1606">PAN RALLADO</text>
+<ellipse cx="144" cy="210" rx="34" ry="22" fill="#F4E3C3" opacity=".25"/>
+<g fill="#D9A35A"><circle cx="110" cy="252" r="6"/><circle cx="126" cy="256" r="5"/><circle cx="142" cy="250" r="7"/><circle cx="160" cy="256" r="5"/><circle cx="176" cy="252" r="6"/><circle cx="194" cy="257" r="5"/><circle cx="212" cy="253" r="6"/><circle cx="230" cy="257" r="4"/><circle cx="246" cy="254" r="5"/></g>
+<g fill="#C08540"><circle cx="118" cy="246" r="4"/><circle cx="152" cy="244" r="4"/><circle cx="186" cy="246" r="4"/><circle cx="222" cy="247" r="4"/><circle cx="262" cy="256" r="4"/></g></svg>

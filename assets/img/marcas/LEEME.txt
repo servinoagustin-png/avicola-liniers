@@ -1,0 +1,4 @@
+Poné acá los logos oficiales de las marcas (PNG o SVG con fondo transparente, ~200 px de alto).
+Después, en assets/js/products.js, completá el campo "logo" de cada marca. Ejemplo:
+  { nombre: "Soychu", logo: "assets/img/marcas/soychu.png" },
+Usá los logos que te provea cada marca o tu distribuidor.

@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" role="img" aria-label="Garritas de pollo"><ellipse cx="200" cy="262" rx="150" ry="16" fill="#000" opacity=".35"/>
+<ellipse cx="200" cy="210" rx="165" ry="54" fill="#2a2220"/><ellipse cx="200" cy="204" rx="145" ry="42" fill="#3a2e2a"/>
+<g stroke-linecap="round" stroke-linejoin="round" fill="none">
+<g transform="rotate(-18 150 160)">
+<path d="M150 96V158" stroke="#E2AA6C" stroke-width="30"/>
+<path d="M150 158L104 214M150 158L150 228M150 158L196 214" stroke="#E8B375" stroke-width="24"/>
+<path d="M146 104V154M146 166L114 206M150 170V218M156 166L188 206" stroke="#F7D7A4" stroke-width="7" opacity=".8"/>
+<circle cx="150" cy="160" r="22" fill="#E8B375" stroke="none"/>
+<path d="M101 218l-8 10M150 232v12M199 218l8 10" stroke="#9C6A3A" stroke-width="7"/>
+</g>
+<g transform="rotate(16 262 150)">
+<path d="M262 84V148" stroke="#DCA263" stroke-width="30"/>
+<path d="M262 148L216 204M262 148L262 218M262 148L308 204" stroke="#E2AC6C" stroke-width="24"/>
+<path d="M258 92V144M258 156L226 196M262 160V208M268 156L300 196" stroke="#F4D09A" stroke-width="7" opacity=".8"/>
+<circle cx="262" cy="150" r="22" fill="#E2AC6C" stroke="none"/>
+<path d="M213 208l-8 10M262 222v12M311 208l8 10" stroke="#9C6A3A" stroke-width="7"/>
+</g></g></svg>

@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" role="img" aria-label="Bondiola de cerdo congelada"><ellipse cx="200" cy="262" rx="150" ry="16" fill="#000" opacity=".35"/>
+<rect x="70" y="190" width="270" height="62" rx="8" fill="#C98B52"/><rect x="70" y="190" width="270" height="12" fill="#A9703D"/>
+<rect x="86" y="108" width="226" height="108" rx="54" fill="#C9675B"/>
+<rect x="86" y="108" width="226" height="40" rx="20" fill="#DA8274" opacity=".7"/>
+<ellipse cx="308" cy="162" rx="36" ry="54" fill="#E8968A"/>
+<path d="M290 132c14 8 22 22 18 40M300 190c8-6 18-4 22 4M288 160c6 6 6 14 2 20" stroke="#F8DCD2" stroke-width="5" fill="none" stroke-linecap="round"/>
+<g stroke="#F4EBDD" stroke-width="4" fill="none"><path d="M132 108c-10 36-10 72 0 108M180 108c-10 36-10 72 0 108M228 108c-10 36-10 72 0 108"/></g>
+<g fill="#E8F6FF" opacity=".85"><circle cx="120" cy="130" r="3"/><circle cx="160" cy="124" r="2"/><circle cx="210" cy="132" r="3"/><circle cx="250" cy="122" r="2"/><circle cx="140" cy="190" r="2"/><circle cx="270" cy="196" r="2"/></g>
+<g transform="translate(330 70)" stroke="#9FD8F5" stroke-width="5" stroke-linecap="round"><path d="M0-26V26M-22-13L22 13M-22 13L22-13M-6-20L0-14L6-20M-6 20L0 14L6 20"/></g></svg>

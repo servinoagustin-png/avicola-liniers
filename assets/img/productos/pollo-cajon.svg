@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" role="img" aria-label="Pollos por cajón"><ellipse cx="200" cy="262" rx="150" ry="16" fill="#000" opacity=".35"/>
+<path d="M92 136L56 104L150 112L168 136Z" fill="#B57742"/><path d="M308 136L344 104L250 112L232 136Z" fill="#B57742"/>
+<ellipse cx="200" cy="126" rx="56" ry="38" fill="#E9AE86"/>
+<ellipse cx="146" cy="134" rx="58" ry="40" fill="#F2BE98"/><ellipse cx="254" cy="134" rx="58" ry="40" fill="#EFB890"/>
+<ellipse cx="136" cy="120" rx="26" ry="12" fill="#F9D9BE"/><ellipse cx="246" cy="120" rx="26" ry="12" fill="#F8D4B6"/>
+<circle cx="112" cy="104" r="12" fill="#F2BE98"/><circle cx="290" cy="104" r="12" fill="#EFB890"/>
+<path d="M88 140H312L300 252H100Z" fill="#C98B52"/><path d="M88 140H312L310 158H90Z" fill="#A9703D"/>
+<path d="M100 252L96 200" stroke="#B27741" stroke-width="2"/>
+<rect x="138" y="178" width="124" height="48" rx="10" fill="#FAF6F0"/>
+<text x="200" y="212" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-weight="900" font-size="28" fill="#D61A26" letter-spacing="3">POLLO</text></svg>

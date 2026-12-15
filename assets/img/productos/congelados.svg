@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" role="img" aria-label="Congelados"><ellipse cx="200" cy="262" rx="150" ry="16" fill="#000" opacity=".35"/>
+<g stroke="#C9961E" stroke-width="2">
+<rect x="150" y="70" width="16" height="96" rx="3" fill="#F6C54A" transform="rotate(-10 158 118)"/>
+<rect x="172" y="58" width="16" height="104" rx="3" fill="#F8CF5E"/>
+<rect x="194" y="64" width="16" height="100" rx="3" fill="#F6C54A" transform="rotate(6 202 114)"/>
+<rect x="214" y="76" width="16" height="92" rx="3" fill="#F8CF5E" transform="rotate(14 222 122)"/>
+<rect x="162" y="86" width="16" height="84" rx="3" fill="#F3BC3A" transform="rotate(4 170 128)"/>
+<rect x="204" y="90" width="16" height="80" rx="3" fill="#F3BC3A" transform="rotate(-4 212 130)"/></g>
+<path d="M134 140C160 160 222 160 248 140L234 252H148Z" fill="#D61A26"/>
+<path d="M134 140C160 160 222 160 248 140" stroke="#A5121B" stroke-width="5" fill="none"/>
+<circle cx="191" cy="206" r="20" fill="#F6B91A"/><path d="M181 206l7 7 13-14" stroke="#D61A26" stroke-width="5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<g fill="#E09A3E"><path d="M262 214c4-18 30-22 42-10c10 12 2 30-16 32c-16 2-30-6-26-22z"/><path d="M300 238c2-16 26-20 36-8c8 12 0 26-16 26c-14 0-22-6-20-18z"/><path d="M60 226c2-16 28-22 40-10c10 12-2 28-18 30c-14 2-24-6-22-20z"/></g>
+<g fill="#F2B95C"><ellipse cx="280" cy="212" rx="10" ry="5"/><ellipse cx="316" cy="234" rx="9" ry="4"/><ellipse cx="78" cy="224" rx="9" ry="4"/></g>
+<g transform="translate(96 96)" stroke="#9FD8F5" stroke-width="5" stroke-linecap="round"><path d="M0-26V26M-22-13L22 13M-22 13L22-13M-6-20L0-14L6-20M-6 20L0 14L6 20"/></g></svg>

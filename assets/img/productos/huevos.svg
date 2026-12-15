@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" role="img" aria-label="Huevos de granja"><ellipse cx="200" cy="262" rx="150" ry="16" fill="#000" opacity=".35"/>
+<path d="M62 168H338L322 252H78Z" fill="#CFC2AE"/>
+<g fill="#F0D2AE"><ellipse cx="112" cy="132" rx="30" ry="38"/><ellipse cx="176" cy="128" rx="30" ry="38"/><ellipse cx="240" cy="128" rx="30" ry="38"/><ellipse cx="300" cy="132" rx="30" ry="38"/></g>
+<g fill="#E9C295"><ellipse cx="140" cy="166" rx="33" ry="41"/><ellipse cx="212" cy="164" rx="33" ry="41"/><ellipse cx="282" cy="166" rx="33" ry="41"/><ellipse cx="74" cy="170" rx="30" ry="38"/></g>
+<g fill="#fff" opacity=".45"><ellipse cx="130" cy="146" rx="9" ry="14"/><ellipse cx="202" cy="144" rx="9" ry="14"/><ellipse cx="272" cy="146" rx="9" ry="14"/></g>
+<path d="M52 186C70 200 90 200 108 186C126 200 146 200 164 186C182 200 202 200 220 186C238 200 258 200 276 186C294 200 314 200 348 186L332 256H68Z" fill="#DDD1BE"/>
+<path d="M70 222H330" stroke="#C4B69F" stroke-width="3"/></svg>
